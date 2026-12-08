@@ -62,15 +62,6 @@ st.header("02. Overview 🌍")
 
 st.caption("Overview Video · 약 3~5분")
 
-st.write(
-    "세계 여러 나라의 친구들은 "
-    "어떻게 인사를 나눌까요?"
-)
-
-st.write(
-    "영상을 보면서 다양한 나라의 "
-    "인사 문화를 만나 보세요!"
-)
 
 if INTRO_VIDEO_URL.strip():
 
