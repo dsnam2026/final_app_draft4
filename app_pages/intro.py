@@ -5,9 +5,9 @@ import streamlit as st
 # YouTube 영상 링크
 # =====================================
 
-INTRO_VIDEO_URL = "https://youtu.be/J9jhl-U-K7U?si=MW-EBBiBK46xgZ-m"
+REFRESH_VIDEO_URL = "https://youtu.be/J9jhl-U-K7U"
 
-OVERVIEW_VIDEO_URL = ""
+INTRO_VIDEO_URL = ""
 
 
 # =====================================
@@ -132,4 +132,3 @@ st.markdown(
     미소는 모두 같아요.
     """
 )
-# TODO: 앱 소개 및 사용법을 여기에 추가하세요.
