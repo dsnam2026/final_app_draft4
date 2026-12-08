@@ -39,7 +39,7 @@ else:
     teacher, guest = user["role"] == "teacher", user.get("guest")
     # 처음 화면: 선생님은 '내 학급', 학생은 자기 학급 수준의 '단어 학습'
     first_stage = next((c.get("stage") for c in classroom.my_classes() if c.get("stage") in STAGES), "elementary")
-    sections = [(None, [page("intro.py", "앱 소개", "🌍")])]
+    sections = [(None, [page("intro.py", "Introduction", "🎬")])]
     if teacher:
         sections.append(("👩‍🏫 선생님", [page("teacher_classes.py", "내 학급", "🏫", default=True),
                                        page("teacher_students.py", "학생 관리", "👥"),
