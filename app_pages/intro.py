@@ -7,7 +7,7 @@ import streamlit as st
 
 REFRESH_VIDEO_URL = "https://youtu.be/J9jhl-U-K7U"
 
-INTRO_VIDEO_URL = ""
+INTRO_VIDEO_URL = "https://youtu.be/8MRFtUNTA2E"
 
 
 # =====================================
