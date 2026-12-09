@@ -56,7 +56,7 @@ else:
                                 page("game_rank.py", "게임 랭킹", "🏆")]))
     sections.append(("🌟 Bonus", [page("world_greetings.py", "Greetings Map", "🗺️")]))
     unread = store.mail_unread()
-    sections.append(("📚 내 학습", [page("ai_tutor.py", "AI 튜터", "🤖"), page("my_words.py", "내 단어", "⭐"), page("attendance.py", "출석", "📅"),
+    sections.append(("📚 내 학습", [page("my_words.py", "내 단어", "⭐"), page("attendance.py", "출석", "📅"),
                                   page("badges.py", "배지", "🏅"), page("report.py", "리포트", "📊"),
                                   page("mail.py", f"편지함 ({unread})" if unread else "편지함", "💌")]))
     if not guest:
